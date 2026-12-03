@@ -1,4 +1,4 @@
-from peges.registration_page import RegistrationPage
+from pages.registration_page import RegistrationPage
 
 VALID_EMAIL = "manuel098@gmail.com"
 VALID_PASSWORD = "Manuel120978$"
