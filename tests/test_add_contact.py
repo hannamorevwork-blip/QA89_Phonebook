@@ -19,6 +19,7 @@ def test_add_contact_success_req_fields(authenticated_driver):
         description=fake.text()
     )
 
+
     print(random_suffix)
 
     contact_page.open_contact_form()
