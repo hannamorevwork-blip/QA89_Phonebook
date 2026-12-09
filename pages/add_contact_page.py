@@ -61,6 +61,11 @@ class ContactPage(BasePage):
         card = self.driver.find_element(By.XPATH, f"//h3[text()='{phone}']/..")
         card.click()
 
+    def create_contact(self, contact):
+        self.open_contact_form()
+        self.fill_contact_form(contact)
+        self.submit_contact()
+
 
 
 
